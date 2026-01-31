@@ -85,7 +85,7 @@ struct WelcomeView: View {
                                     }
                                 } label: {
                                     Image(systemName: showPassword ? "eye.slash" : "eye")
-                                        .foregroundColor(Brand.textSecondary)
+                                        .foregroundColor(Brand.purple)
                                         .font(.system(size: 18, weight: .semibold))
                                         .padding(.horizontal, 2)
                                 }
